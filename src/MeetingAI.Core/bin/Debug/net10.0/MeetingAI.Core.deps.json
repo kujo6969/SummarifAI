@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MeetingAI.Core/1.0.0": {
+        "runtime": {
+          "MeetingAI.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MeetingAI.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

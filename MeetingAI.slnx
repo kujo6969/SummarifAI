@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MeetingAI.AI/MeetingAI.AI.csproj" />
+    <Project Path="src/MeetingAI.Application/MeetingAI.Application.csproj" />
+    <Project Path="src/MeetingAI.Core/MeetingAI.Core.csproj" />
+    <Project Path="src/MeetingAI.Infrastructure/MeetingAI.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/MeetingAI.Web/">
+    <Project Path="src/MeetingAI.Web/MeetingAI.csproj" />
+  </Folder>
+</Solution>

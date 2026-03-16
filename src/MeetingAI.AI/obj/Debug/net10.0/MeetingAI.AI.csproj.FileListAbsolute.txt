@@ -1,0 +1,11 @@
+C:\source_code\testing3\src\MeetingAI.AI\bin\Debug\net10.0\MeetingAI.AI.deps.json
+C:\source_code\testing3\src\MeetingAI.AI\bin\Debug\net10.0\MeetingAI.AI.dll
+C:\source_code\testing3\src\MeetingAI.AI\bin\Debug\net10.0\MeetingAI.AI.pdb
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\MeetingAI.AI.GeneratedMSBuildEditorConfig.editorconfig
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\MeetingAI.AI.AssemblyInfoInputs.cache
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\MeetingAI.AI.AssemblyInfo.cs
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\MeetingAI.AI.csproj.CoreCompileInputs.cache
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\MeetingAI.AI.dll
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\refint\MeetingAI.AI.dll
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\MeetingAI.AI.pdb
+C:\source_code\testing3\src\MeetingAI.AI\obj\Debug\net10.0\ref\MeetingAI.AI.dll

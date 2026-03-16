@@ -1,0 +1,15 @@
+C:\source_code\testing3\src\MeetingAI.Application\bin\Debug\net10.0\MeetingAI.Application.deps.json
+C:\source_code\testing3\src\MeetingAI.Application\bin\Debug\net10.0\MeetingAI.Application.dll
+C:\source_code\testing3\src\MeetingAI.Application\bin\Debug\net10.0\MeetingAI.Application.pdb
+C:\source_code\testing3\src\MeetingAI.Application\bin\Debug\net10.0\MeetingAI.Core.dll
+C:\source_code\testing3\src\MeetingAI.Application\bin\Debug\net10.0\MeetingAI.Core.pdb
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.csproj.AssemblyReference.cache
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.AssemblyInfoInputs.cache
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.AssemblyInfo.cs
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.csproj.CoreCompileInputs.cache
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingA.3493DB93.Up2Date
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.dll
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\refint\MeetingAI.Application.dll
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\MeetingAI.Application.pdb
+C:\source_code\testing3\src\MeetingAI.Application\obj\Debug\net10.0\ref\MeetingAI.Application.dll

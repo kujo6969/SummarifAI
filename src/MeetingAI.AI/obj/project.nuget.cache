@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "5Xy7pG+EIpo=",
+  "success": true,
+  "projectFilePath": "C:\\source_code\\testing3\\src\\MeetingAI.AI\\MeetingAI.AI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jmofianga\\.nuget\\packages\\system.text.json\\10.0.5\\system.text.json.10.0.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Text.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\source_code\\testing3\\src\\MeetingAI.AI\\MeetingAI.AI.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\source_code\\testing3\\src\\MeetingAI.AI\\MeetingAI.AI.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
